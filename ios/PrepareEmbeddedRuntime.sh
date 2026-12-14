@@ -27,7 +27,7 @@ trap 'rm -rf "${WORK_DIR}"' EXIT
 # when the release is unchanged, and a failed download falls back to it.
 # To use your own build, copy it over the cached jar and set BRIDGE_JAR_OFFLINE=1.
 BRIDGE_JAR="${CACHE_DIR}/embedded-bridge.jar"
-BRIDGE_JAR_URL="https://github.com/aayush2622/DartotsuExtensionBridge/releases/download/latest/embedded-bridge.jar"
+BRIDGE_JAR_URL="https://github.com/Akariusedyeet/DartotsuExtensionBridge/releases/download/latest/embedded-bridge.jar"
 
 OPENJDK_ZIP="${CACHE_DIR}/OpenJDK.xcframework.zip"
 JAVA_BUNDLE_ZIP="${CACHE_DIR}/java_bundle-device.zip"
