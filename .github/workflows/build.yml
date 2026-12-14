@@ -5,6 +5,7 @@ on:
     branches: [master]
     paths-ignore:
       - "plugins.json"
+  workflow_dispatch:
 
 # Needed to create/delete releases and tags.
 permissions:
